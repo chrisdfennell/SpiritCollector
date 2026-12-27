@@ -1,10 +1,11 @@
 # Spirit Collectors
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Phaser 3](https://img.shields.io/badge/Phaser_3-8B36DB?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCI+PHRleHQgeD0iNCIgeT0iMTgiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IndoaXRlIj7wn46uPC90ZXh0Pjwvc3ZnPg==&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![HTML5 Canvas](https://img.shields.io/badge/Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JSON](https://img.shields.io/badge/Data--Driven-JSON-292929?style=for-the-badge&logo=json&logoColor=white)
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/SpiritCollector.svg)](https://github.com/chrisdfennell/SpiritCollector)
+
+![Phaser 3](https://chrisdfennell.github.io/img/badges/made/phaser-3.svg)
+![Vite](https://chrisdfennell.github.io/img/badges/made/vite.svg)
+![HTML5 Canvas](https://chrisdfennell.github.io/img/badges/made/canvas.svg)
+![JSON](https://chrisdfennell.github.io/img/badges/made/data-driven-json.svg)
 
 A Pokemon-inspired monster collecting RPG built entirely in the browser. Explore an interconnected world, battle wild creatures, collect and train your party, and challenge NPC trainers — all rendered with procedural pixel-art graphics, no sprite sheets required.
 
